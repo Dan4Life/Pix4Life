@@ -1,0 +1,23 @@
+.idea
+
+# Build artifacts
+build/
+pix4life
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+
+# Debug / crash artifacts
+*.dSYM/
+core
+core.*
+
+# Test outputs
+tests/tmp_out/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
